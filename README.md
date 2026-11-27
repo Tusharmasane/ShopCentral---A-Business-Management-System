@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=230&section=header&text=Shop%20Central&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Shop%20Management%20%26%20GST%20Billing%20System&descSize=20&descAlignY=58" alt="Shop Central banner" width="100%"/>
-
 <a href="https://github.com/Tusharmasane/ShopCentral---A-Business-Management-System">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=6C63FF&center=true&vCenter=true&width=700&lines=Generate+GST+invoices+in+seconds+%F0%9F%A7%BE;Manage+products%2C+categories+%26+customers+%F0%9F%93%A6;Track+sales+with+live+dashboards+%F0%9F%93%8A;Print+PDF+invoices+with+one+click+%F0%9F%96%A8%EF%B8%8F" alt="Typing animation" />
 </a>
