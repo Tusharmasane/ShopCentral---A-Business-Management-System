@@ -1,0 +1,4 @@
+SELECT sum(grand_total) as 'Total Sales', MONTH(invoice_date) as 'Month' 
+FROM INVOICE 
+WHERE YEAR(invoice_date) = 2021 
+group by MONTH(invoice_date);
